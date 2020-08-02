@@ -1,0 +1,5 @@
+The group code is a 2-byte binary value (1 byte in DXF files prior to AutoCAD Release 14), and the value that follows is one of the following:
+* A 2-byte integer with the least significant byte first and the most significant byte last
+* An 8-byte IEEE double-precision floating-point number stored with the least significant byte first and the most significant byte last
+* An ASCII string terminated by a 0 (NULL) byte
+* A raw array of bytes, preceded by size of the array saved in one-byte variable. Used for Code Group 310 only
